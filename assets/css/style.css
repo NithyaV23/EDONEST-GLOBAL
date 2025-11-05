@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /*
-Theme Name: Edupls Education HTML5 Template
+Theme Name: edonest Education HTML5 Template
 Theme URI:
 Design by: Uzzol
 Developed by: Asadur Jaman Nur
@@ -1359,7 +1359,7 @@ input[type=button] {
 }
 
 .header-layout1 .menu-area-content .main-menu>ul>li>a:hover {
-  color: var(--color-black);
+  color: #ffffff;
 }
 
 .header-layout1 .menu-area-content .main-menu>ul>li.menu-item-has-children>a:after {
